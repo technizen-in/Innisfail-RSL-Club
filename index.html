@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Innisfail RSL Club | Bar & Restaurant</title>
+
+<style>
+:root{
+    --navy:#101a27;
+    --navy2:#18283a;
+    --blue:#28567c;
+    --gold:#c9a45c;
+    --gold2:#e3c886;
+    --cream:#f4f0e7;
+    --white:#fffdf8;
+    --text:#24272b;
+    --muted:#6c7074;
+    --red:#8d3434;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:var(--cream);
+    color:var(--text);
+    line-height:1.6;
+}
+
+a{text-decoration:none;color:inherit}
+
+.container{
+    width:min(1160px,92%);
+    margin:auto;
+}
+
+/* NAVIGATION */
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(16,26,39,.98);
+    border-bottom:1px solid rgba(201,164,92,.25);
+}
+
+.nav-inner{
+    min-height:78px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:13px;
+    color:white;
+}
+
+.logo-mark{
+    width:45px;
+    height:45px;
+    border:1px solid var(--gold);
+    display:grid;
+    place-items:center;
+    color:var(--gold2);
+    font-family:Georgia,serif;
+    font-size:21px;
+}
+
+.logo strong{
+    display:block;
+    font-family:Georgia,serif;
+    font-size:19px;
+    letter-spacing:1px;
+}
+
+.logo span{
+    display:block;
+    color:var(--gold);
+    font-size:9px;
+    letter-spacing:3px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    color:#eef1f4;
+}
+
+.nav-links a{
+    font-size:13px;
+}
+
+.nav-links a:hover{
+    color:var(--gold2);
+}
+
+.nav-btn{
+    border:1px solid var(--gold);
+    padding:10px 17px;
+}
+
+/* HERO */
+.hero{
+    min-height:760px;
+    display:flex;
+    align-items:center;
+    position:relative;
+    background:
+        linear-gradient(90deg,rgba(8,15,23,.95) 0%,rgba(8,15,23,.78) 48%,rgba(8,15,23,.28) 100%),
+        url("https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1900&q=85")
+        center/cover;
+    color:white;
+}
+
+.hero-content{
+    max-width:770px;
+    padding:100px 0;
+}
+
+.eyebrow{
+    color:var(--gold2);
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:12px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-family:Georgia,serif;
+    font-size:clamp(52px,7vw,90px);
+    line-height:.96;
+    margin-bottom:25px;
+}
+
+.hero h1 span{
+    color:var(--gold2);
+}
+
+.hero p{
+    max-width:630px;
+    color:#d8dee4;
+    font-size:18px;
+    margin-bottom:35px;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:13px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:14px 23px;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:.4px;
+    transition:.25s;
+}
+
+.btn-gold{
+    background:var(--gold);
+    color:#111923;
+}
+
+.btn-gold:hover{
+    background:var(--gold2);
+    transform:translateY(-2px);
+}
+
+.btn-outline{
+    color:white;
+    border:1px solid rgba(255,255,255,.65);
+}
+
+.btn-outline:hover{
+    background:white;
+    color:var(--navy);
+}
+
+.hero-info{
+    display:flex;
+    flex-wrap:wrap;
+    gap:35px;
+    margin-top:55px;
+}
+
+.hero-info strong{
+    display:block;
+    font-family:Georgia,serif;
+    font-size:17px;
+}
+
+.hero-info span{
+    display:block;
+    color:#aeb7c0;
+    font-size:12px;
+}
+
+/* INTRO */
+.intro{
+    padding:100px 0;
+    background:var(--white);
+}
+
+.intro-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.label{
+    color:#997530;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:11px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+h2{
+    font-family:Georgia,serif;
+    font-size:clamp(36px,4vw,55px);
+    line-height:1.08;
+    margin-bottom:20px;
+}
+
+.intro p{
+    color:var(--muted);
+    margin-bottom:18px;
+}
+
+.image-frame{
+    position:relative;
+}
+
+.image-frame img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+.image-note{
+    position:absolute;
+    bottom:22px;
+    left:22px;
+    right:22px;
+    background:rgba(16,26,39,.93);
+    color:white;
+    padding:20px;
+    border-left:3px solid var(--gold);
+}
+
+.image-note small{
+    color:#c4ccd4;
+}
+
+/* VALUES */
+.values{
+    background:var(--navy);
+    color:white;
+    padding:100px 0;
+}
+
+.heading{
+    text-align:center;
+    max-width:720px;
+    margin:0 auto 55px;
+}
+
+.heading p{
+    color:#aeb8c1;
+}
+
+.value-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.value-card{
+    padding:35px;
+    background:var(--navy2);
+    border:1px solid rgba(201,164,92,.18);
+    transition:.25s;
+}
+
+.value-card:hover{
+    transform:translateY(-5px);
+    border-color:rgba(201,164,92,.65);
+}
+
+.value-number{
+    color:var(--gold2);
+    font-size:12px;
+    letter-spacing:2px;
+    margin-bottom:25px;
+}
+
+.value-card h3{
+    font-family:Georgia,serif;
+    font-size:25px;
+    margin-bottom:12px;
+}
+
+.value-card p{
+    color:#aeb7bf;
+    font-size:14px;
+}
+
+/* EXPERIENCE */
+.experience{
+    padding:100px 0;
+    background:#ece5d9;
+}
+
+.exp-grid{
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:60px;
+    align-items:center;
+}
+
+.exp-image img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+.exp-copy p{
+    color:#6b665f;
+    margin-bottom:18px;
+}
+
+.feature-list{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-top:30px;
+}
+
+.feature{
+    background:white;
+    padding:19px;
+    border-left:3px solid var(--gold);
+}
+
+.feature strong{
+    display:block;
+    font-family:Georgia,serif;
+    margin-bottom:4px;
+}
+
+.feature span{
+    font-size:12px;
+    color:#78736d;
+}
+
+/* LOCAL */
+.local{
+    padding:100px 0;
+    background:var(--white);
+}
+
+.local-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.local-card{
+    position:relative;
+    min-height:350px;
+    overflow:hidden;
+}
+
+.local-card img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.local-card:hover img{
+    transform:scale(1.07);
+}
+
+.local-card:after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(transparent 30%,rgba(7,12,18,.92));
+}
+
+.local-content{
+    position:absolute;
+    z-index:2;
+    left:0;
+    right:0;
+    bottom:0;
+    padding:25px;
+    color:white;
+}
+
+.local-content h3{
+    font-family:Georgia,serif;
+    font-size:25px;
+}
+
+.local-content p{
+    color:#d3d9de;
+    font-size:13px;
+}
+
+/* CTA */
+.cta{
+    padding:95px 0;
+    text-align:center;
+    color:white;
+    background:
+        linear-gradient(rgba(18,30,44,.92),rgba(18,30,44,.92)),
+        url("https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1900&q=85")
+        center/cover;
+}
+
+.cta h2{
+    max-width:780px;
+    margin:0 auto 18px;
+}
+
+.cta p{
+    max-width:650px;
+    margin:0 auto 30px;
+    color:#cbd2d8;
+}
+
+/* CONTACT */
+.contact{
+    padding:100px 0;
+    background:#ece5d9;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:40px;
+}
+
+.contact-box{
+    background:var(--navy);
+    color:white;
+    padding:42px;
+}
+
+.contact-box h2{
+    font-size:42px;
+}
+
+.contact-item{
+    padding:20px 0;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.contact-item small{
+    display:block;
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:10px;
+    margin-bottom:5px;
+}
+
+.contact-item span,
+.contact-item a{
+    color:#dce1e5;
+    font-size:14px;
+}
+
+.map iframe{
+    width:100%;
+    height:100%;
+    min-height:480px;
+    border:0;
+}
+
+/* TECHNIZEN */
+.technizen{
+    padding:80px 0;
+    background:white;
+}
+
+.tech-box{
+    padding:55px;
+    text-align:center;
+    background:#f8f2e8;
+    border:1px solid #e4d7c4;
+}
+
+.tech-tag{
+    display:inline-block;
+    background:var(--navy);
+    color:var(--gold2);
+    padding:8px 14px;
+    font-size:10px;
+    letter-spacing:2px;
+    margin-bottom:20px;
+}
+
+.tech-box h2{
+    max-width:800px;
+    margin:0 auto 15px;
+}
+
+.tech-box>p{
+    max-width:700px;
+    margin:0 auto;
+    color:#6e675e;
+}
+
+.price{
+    margin:20px 0;
+    font-size:25px;
+    font-weight:bold;
+    color:#99702e;
+}
+
+.price span{
+    font-size:14px;
+    font-weight:normal;
+    color:#6e675e;
+}
+
+.benefits{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:9px;
+    max-width:900px;
+    margin:25px auto 30px;
+}
+
+.benefit{
+    background:white;
+    border:1px solid #e3d9cc;
+    padding:9px 13px;
+    font-size:12px;
+    color:#5e5850;
+}
+
+/* FOOTER */
+footer{
+    background:#0b1118;
+    color:#9fa8b0;
+    padding:50px 0 0;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:40px;
+}
+
+footer h3{
+    color:white;
+    font-family:Georgia,serif;
+    margin-bottom:14px;
+}
+
+footer p{
+    font-size:13px;
+}
+
+footer a{
+    color:#cfb477;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.1);
+    text-align:center;
+    padding:25px 0;
+    font-size:12px;
+    color:#7d858c;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    right:22px;
+    bottom:22px;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    background:#25d366;
+    color:white;
+    display:grid;
+    place-items:center;
+    font-size:27px;
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+    z-index:3000;
+}
+
+/* POPUP */
+.popup-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(4,9,14,.82);
+    z-index:6000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.popup{
+    width:min(550px,100%);
+    background:#fffaf1;
+    color:#17202a;
+    padding:43px;
+    text-align:center;
+    border-top:4px solid var(--gold);
+}
+
+.popup-icon{
+    width:58px;
+    height:58px;
+    border:1px solid var(--gold);
+    margin:0 auto 20px;
+    display:grid;
+    place-items:center;
+    color:#99702e;
+    font-family:Georgia,serif;
+    font-size:23px;
+}
+
+.popup h2{
+    font-size:31px;
+}
+
+.popup p{
+    color:#69635b;
+    font-size:14px;
+    margin-bottom:12px;
+}
+
+.popup strong{
+    color:#99702e;
+}
+
+.popup-actions{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+/* MOBILE */
+@media(max-width:850px){
+
+    .nav-links a:not(.nav-btn){
+        display:none;
+    }
+
+    .intro-grid,
+    .exp-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .value-grid,
+    .local-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:560px){
+
+    .hero{
+        min-height:680px;
+    }
+
+    .hero h1{
+        font-size:52px;
+    }
+
+    .value-grid,
+    .local-grid,
+    .feature-list,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .intro,
+    .values,
+    .experience,
+    .local,
+    .contact{
+        padding:70px 0;
+    }
+
+    .tech-box{
+        padding:35px 20px;
+    }
+
+    .contact-box{
+        padding:30px;
+    }
+
+    .popup{
+        padding:32px 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TECHNIZEN POPUP -->
+<div class="popup-overlay" id="techPopup">
+
+    <div class="popup">
+
+        <div class="popup-icon">T</div>
+
+        <div class="label">Website Concept</div>
+
+        <h2>Sample Website by Technizen Solutions</h2>
+
+        <p>
+            This is a sample website concept created by
+            <strong>Technizen Solutions</strong>.
+        </p>
+
+        <p>
+            All rights reserved to Technizen Solutions.
+            Want a professional website for your business?
+        </p>
+
+        <p>
+            Visit <strong>technizen.com.au</strong> or contact us directly.
+        </p>
+
+        <p>
+            WhatsApp: <strong>+61 3 4236 1236</strong>
+        </p>
+
+        <div class="popup-actions">
+
+            <a
+                href="https://wa.me/61342361236"
+                target="_blank"
+                class="btn btn-gold">
+                CONTACT TECHNIZEN
+            </a>
+
+            <button
+                onclick="closePopup()"
+                class="btn"
+                style="background:#101a27;color:white;border:0;cursor:pointer;">
+                CONTINUE TO WEBSITE
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- NAVIGATION -->
+<nav>
+
+    <div class="container nav-inner">
+
+        <a href="#" class="logo">
+
+            <div class="logo-mark">R</div>
+
+            <div>
+                <strong>INNISFAIL RSL CLUB</strong>
+                <span>18 FITZGERALD ESPLANADE</span>
+            </div>
+
+        </a>
+
+        <div class="nav-links">
+
+            <a href="#about">About</a>
+            <a href="#facilities">Experience</a>
+            <a href="#community">Community</a>
+            <a href="#contact">Contact</a>
+
+            <a
+                href="https://wa.me/61342361236"
+                target="_blank"
+                class="nav-btn">
+                ENQUIRE
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                RSL Club · Bar · Restaurant · Innisfail
+            </div>
+
+            <h1>
+                A place to<br>
+                <span>connect.</span>
+                <br>Remember. Relax.
+            </h1>
+
+            <p>
+                Welcome to Innisfail RSL Club — a welcoming local
+                destination for dining, drinks, friendship and
+                community on Fitzgerald Esplanade.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#contact" class="btn btn-gold">
+                    VISIT THE CLUB
+                </a>
+
+                <a
+                    href="tel:+61740611601"
+                    class="btn btn-outline">
+                    CALL 07 4061 1601
+                </a>
+
+            </div>
+
+            <div class="hero-info">
+
+                <div>
+                    <strong>18 Fitzgerald Esplanade</strong>
+                    <span>Innisfail QLD 4860</span>
+                </div>
+
+                <div>
+                    <strong>Bar & Restaurant</strong>
+                    <span>Food · Drinks · Community</span>
+                </div>
+
+                <div>
+                    <strong>Local Club</strong>
+                    <span>Connecting Innisfail</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="intro" id="about">
+
+    <div class="container intro-grid">
+
+        <div>
+
+            <div class="label">Welcome to Innisfail RSL</div>
+
+            <h2>A local place built around community.</h2>
+
+            <p>
+                Innisfail RSL Club offers a comfortable place for
+                locals and visitors to come together, enjoy a meal,
+                have a drink and spend time with friends.
+            </p>
+
+            <p>
+                Located on Fitzgerald Esplanade, the club combines
+                a relaxed bar and restaurant atmosphere with the
+                strong community spirit associated with the RSL.
+            </p>
+
+            <a href="#contact" class="btn btn-gold">
+                FIND THE CLUB
+            </a>
+
+        </div>
+
+        <div class="image-frame">
+
+            <img
+                src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1200&q=85"
+                alt="Restaurant dining">
+
+            <div class="image-note">
+                <strong>Food, friendship & community</strong><br>
+                <small>
+                    A welcoming place to meet and enjoy time together.
+                </small>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CLUB EXPERIENCE -->
+<section class="values" id="facilities">
+
+    <div class="container">
+
+        <div class="heading">
+
+            <div class="label" style="color:#e0bf78;">
+                The Club Experience
+            </div>
+
+            <h2>
+                More than a place for a meal.
+            </h2>
+
+            <p>
+                Innisfail RSL Club is about bringing people together
+                in a relaxed and welcoming environment.
+            </p>
+
+        </div>
+
+        <div class="value-grid">
+
+            <div class="value-card">
+
+                <div class="value-number">01 · DINING</div>
+
+                <h3>Bar & Restaurant</h3>
+
+                <p>
+                    Enjoy a relaxed dining experience and spend time
+                    with friends and family in a comfortable setting.
+                </p>
+
+            </div>
+
+            <div class="value-card">
+
+                <div class="value-number">02 · SOCIAL</div>
+
+                <h3>Meet & Connect</h3>
+
+                <p>
+                    A familiar local environment for catching up,
+                    sharing a meal and enjoying good company.
+                </p>
+
+            </div>
+
+            <div class="value-card">
+
+                <div class="value-number">03 · COMMUNITY</div>
+
+                <h3>Local Spirit</h3>
+
+                <p>
+                    A club connected with the people and community
+                    of Innisfail and the surrounding region.
+                </p>
+
+            </div>
+
+            <div class="value-card">
+
+                <div class="value-number">04 · RELAX</div>
+
+                <h3>Unwind</h3>
+
+                <p>
+                    Take a break from the day and enjoy a relaxed
+                    atmosphere with a drink or meal.
+                </p>
+
+            </div>
+
+            <div class="value-card">
+
+                <div class="value-number">05 · TOGETHER</div>
+
+                <h3>Good Company</h3>
+
+                <p>
+                    Bring your friends, meet someone new and enjoy
+                    the simple pleasure of being together.
+                </p>
+
+            </div>
+
+            <div class="value-card">
+
+                <div class="value-number">06 · LOCAL</div>
+
+                <h3>Innisfail</h3>
+
+                <p>
+                    Conveniently located on Fitzgerald Esplanade,
+                    close to the heart of town.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+<section class="experience">
+
+    <div class="container exp-grid">
+
+        <div class="exp-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85"
+                alt="Restaurant atmosphere">
+
+        </div>
+
+        <div class="exp-copy">
+
+            <div class="label">Your Local Club</div>
+
+            <h2>Come for the atmosphere. Stay for the people.</h2>
+
+            <p>
+                A good local club is about more than the building.
+                It's about familiar faces, shared conversations
+                and having somewhere comfortable to spend time.
+            </p>
+
+            <p>
+                Whether you're joining friends for a meal or simply
+                looking for somewhere to unwind, Innisfail RSL Club
+                offers a relaxed community atmosphere.
+            </p>
+
+            <div class="feature-list">
+
+                <div class="feature">
+                    <strong>🍽 Dining</strong>
+                    <span>A comfortable place to enjoy a meal.</span>
+                </div>
+
+                <div class="feature">
+                    <strong>🍺 Bar</strong>
+                    <span>Relax with a drink and good company.</span>
+                </div>
+
+                <div class="feature">
+                    <strong>🤝 Community</strong>
+                    <span>A place where people can connect.</span>
+                </div>
+
+                <div class="feature">
+                    <strong>📍 Central Location</strong>
+                    <span>Find us on Fitzgerald Esplanade.</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COMMUNITY -->
+<section class="local" id="community">
+
+    <div class="container">
+
+        <div class="heading">
+
+            <div class="label">Innisfail & Beyond</div>
+
+            <h2>Part of the local community.</h2>
+
+            <p>
+                Enjoy the atmosphere of Innisfail and make the club
+                part of your next visit around the Cassowary Coast.
+            </p>
+
+        </div>
+
+        <div class="local-grid">
+
+            <div class="local-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85"
+                    alt="Queensland landscape">
+
+                <div class="local-content">
+
+                    <h3>Explore Innisfail</h3>
+
+                    <p>
+                        Discover the local town and surrounding
+                        tropical Queensland.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="local-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=85"
+                    alt="Restaurant dining">
+
+                <div class="local-content">
+
+                    <h3>Food & Friendship</h3>
+
+                    <p>
+                        Meet friends and enjoy a relaxed meal together.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="local-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1000&q=85"
+                    alt="Bar and dining">
+
+                <div class="local-content">
+
+                    <h3>Relax & Unwind</h3>
+
+                    <p>
+                        Finish your day with good company and
+                        a comfortable atmosphere.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+    <div class="container">
+
+        <div class="label" style="color:#e1bf79;">
+            Visit Innisfail RSL Club
+        </div>
+
+        <h2>
+            Good food. Good company. A place to belong.
+        </h2>
+
+        <p>
+            Make Innisfail RSL Club part of your next day or
+            evening in town.
+        </p>
+
+        <div class="buttons" style="justify-content:center;">
+
+            <a href="#contact" class="btn btn-gold">
+                GET DIRECTIONS
+            </a>
+
+            <a
+                href="tel:+61740611601"
+                class="btn btn-outline">
+                CALL THE CLUB
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <div class="container contact-grid">
+
+        <div class="contact-box">
+
+            <div class="label">Visit Us</div>
+
+            <h2>Come and connect.</h2>
+
+            <div class="contact-item">
+
+                <small>Address</small>
+
+                <span>
+                    18 Fitzgerald Esplanade,<br>
+                    Innisfail QLD 4860,<br>
+                    Australia
+                </span>
+
+            </div>
+
+            <div class="contact-item">
+
+                <small>Phone</small>
+
+                <a href="tel:+61740611601">
+                    (07) 4061 1601
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <small>Email</small>
+
+                <a href="mailto:admin@innisfailrsl.com.au">
+                    admin@innisfailrsl.com.au
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <small>Location</small>
+
+                <span>
+                    Fitzgerald Esplanade · Innisfail · Queensland
+                </span>
+
+            </div>
+
+            <div style="margin-top:30px;">
+
+                <a
+                    href="https://www.google.com/maps/place/Innisfail+RSL+Club/@-17.5254931,146.0296398,16z"
+                    target="_blank"
+                    class="btn btn-gold">
+                    OPEN IN GOOGLE MAPS
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="map">
+
+            <iframe
+                src="https://www.google.com/maps?q=Innisfail%20RSL%20Club%2C%2018%20Fitzgerald%20Esplanade%2C%20Innisfail%20QLD%204860&output=embed"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TECHNIZEN PROMO -->
+<section class="technizen">
+
+    <div class="container">
+
+        <div class="tech-box">
+
+            <div class="tech-tag">
+                WEBSITE BY TECHNIZEN SOLUTIONS
+            </div>
+
+            <div class="label">
+                LOVE THIS WEBSITE?
+            </div>
+
+            <h2>
+                We Can Build A Similar Or Even Better Website For You.
+            </h2>
+
+            <p>
+                Give your business a professional online presence
+                with your own custom website and domain like
+                <strong>yourbusiness.com.au</strong>.
+            </p>
+
+            <div class="price">
+                Single page site starting A$299 for first year
+                <span> · Renewal 60% OFF</span>
+            </div>
+
+            <div class="benefits">
+
+                <div class="benefit">✓ Own Domain</div>
+                <div class="benefit">✓ Brand Protection</div>
+                <div class="benefit">✓ Brand Awareness</div>
+                <div class="benefit">✓ 24×7 Availability</div>
+                <div class="benefit">✓ Booking & Enquiries</div>
+                <div class="benefit">✓ Organic Visibility</div>
+                <div class="benefit">✓ Professional Credibility</div>
+                <div class="benefit">✓ Mobile Friendly</div>
+                <div class="benefit">✓ More Enquiries</div>
+
+            </div>
+
+            <div class="buttons" style="justify-content:center;">
+
+                <a
+                    href="https://wa.me/61342361236"
+                    target="_blank"
+                    class="btn btn-gold">
+                    BUILD MY WEBSITE
+                </a>
+
+                <a
+                    href="https://technizen.com.au/pay299"
+                    target="_blank"
+                    class="btn"
+                    style="background:#101a27;color:white;">
+                    Get this template
+                </a>
+
+                <a
+                    href="https://technizen.com.au/promo"
+                    target="_blank"
+                    class="btn"
+                    style="border:1px solid #101a27;color:#101a27;">
+                    Browse other templates
+                </a>
+
+            </div>
+
+            <p style="margin-top:25px;font-size:12px;color:#887d73;">
+                Custom design · Custom domain · Business-focused website
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <h3>Innisfail RSL Club</h3>
+
+                <p>
+                    A welcoming local destination for dining,
+                    drinks, friendship and community in Innisfail.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Visit</h3>
+
+                <p>
+                    18 Fitzgerald Esplanade<br>
+                    Innisfail QLD 4860<br>
+                    Australia
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Contact</h3>
+
+                <p>
+                    <a href="tel:+61740611601">
+                        (07) 4061 1601
+                    </a><br>
+
+                    <a href="mailto:admin@innisfailrsl.com.au">
+                        admin@innisfailrsl.com.au
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom" id="7lbpme">
+
+            This sample website was developed by
+            <a href="https://technizen.in/">Technizen Solutions</a>.
+
+            <br><br>
+
+            Want a website like this for your business?
+            Contact Technizen Solutions.
+
+            <br><br>
+
+            © 2026 Technizen Solutions · Sample Website Concept
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- FLOATING TECHNIZEN WHATSAPP -->
+<a
+    href="https://wa.me/61342361236"
+    target="_blank"
+    class="whatsapp"
+    aria-label="Contact Technizen Solutions on WhatsApp">
+    ☎
+</a>
+
+
+<script>
+function closePopup(){
+    document.getElementById("techPopup").style.display="none";
+}
+
+document.getElementById("techPopup").addEventListener("click",function(e){
+    if(e.target === this){
+        closePopup();
+    }
+});
+</script>
+
+</body>
+</html>
